@@ -4,7 +4,7 @@
         size="lg"
         auto-focus
         :backdrop="null"
-        @input="$emit('cancel')">
+        @update:model-value="$emit('cancel')">
         <alerts
             :alerts="alerts"
             @dismiss="$emit('dismiss-alert', $event)" />
