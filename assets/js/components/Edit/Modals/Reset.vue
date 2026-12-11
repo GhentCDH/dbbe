@@ -3,7 +3,7 @@
         :model-value="show"
         :title="'Reset' + title"
         auto-focus
-        @input="$emit('cancel')">
+        @update:model-value="$emit('cancel')">
         <p>Are you sure you want to reset the {{ title }} information?</p>
       <template #footer>
         <btn @click.native="$emit('cancel')">Cancel</btn>

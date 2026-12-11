@@ -3,7 +3,7 @@
         :model-value="show"
         title="Invalid fields"
         auto-focus
-        @input="$emit('cancel')">
+        @update:model-value="$emit('cancel')">
         <p>There are invalid input fields. Please correct them.</p>
       <template #footer>
             <btn

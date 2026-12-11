@@ -3,7 +3,7 @@
       :model-value="show"
       size="lg"
       auto-focus
-      @input="$emit('cancel')"
+      @update:model-value="$emit('cancel')"
   >
     <alerts
         :alerts="alerts"
